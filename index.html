@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="session" content="__NONCE__"><title>BugCinema · Interaction replay</title>
+<link href="/style.css" rel="stylesheet"><script src="/ui.js" defer></script></head><body>
+<header><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10h28v20H4zM5 10l3-6h24l-2 6M12 4l-3 6M21 4l-3 6M15 16l8 5-8 4z"/></svg><b>BugCinema</b><small>Interaction replay</small><span class="grow"></span>
+<button class="quiet" id="history" >History</button><button id="export" hidden>Export JSON</button></header>
+<div role="alert" id="error"></div><main><div class="line"><h1 class="grow">Replay a failure</h1><a class="button" href="/stage.html" target="_blank">Open recording lab ↗</a><a href="/recorder.js" download>Get recorder</a></div>
+<p>Load a trace from your app or record one in the lab. The player reconstructs interaction geometry without capturing the page contents.</p>
+<div class="line"><label>Open JSON<input type="file" id="trace" accept=".json"></label><button id="demo" class="quiet">Load sample</button></div>
+<div id="output"></div></main>
+<footer>Mudassir Abbas &nbsp; / &nbsp; BugCinema &nbsp; · &nbsp; Up to 60 results saved on this device. Manage them in History.</footer>
+<dialog id="drawer"><div class="line"><h2 class="grow">Local history</h2><button id="close" class="quiet">Close</button></div><div id="jobs"></div></dialog></body></html>
